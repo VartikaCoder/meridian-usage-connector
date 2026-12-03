@@ -1,8 +1,4 @@
-# Starter kit — Meridian Life Sciences usage assignment
 
-**Assignment ID: Fullstack-ClaudeGemini-UsageConnector-v1** — quote this ID when you submit.
-
-This kit accompanies the assignment brief (`ASSIGNMENT.pdf` / `ASSIGNMENT.md` alongside this folder). Everything a candidate needs is here; nothing requires an account with either platform to read or ingest.
 
 ```
 starter-kit/
